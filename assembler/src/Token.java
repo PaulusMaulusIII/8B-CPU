@@ -12,7 +12,7 @@ public enum Token {
     INC("INC"       , "10001100"),
     DEC("DEC"       , "10001101"),
     ADDR("$"        , ""),
-    REG("%R"         , ""),
+    REG("%R"        , ""),
     NUM(""          , "");
 
     public final String val;

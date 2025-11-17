@@ -15,9 +15,10 @@ public class App {
         }
 
         if (in == null || out == null) {
+            new File("build/").mkdir();
             in = new File("in.asm");
-            bin = new File("bin/out.bin");
-            out = new File("bin/out.hex");
+            bin = new File("build/out.bin");
+            out = new File("build/out.hex");
         }
 
         System.out.println();
